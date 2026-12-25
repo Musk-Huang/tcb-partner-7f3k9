@@ -248,7 +248,7 @@ html.partner-open #formal-notice{display:none!important}
   <!-- HOME -->
   <section id="view-home">
     <div class="hero">
-      <span class="tag">測試系統 · 五類題庫共 3,000 題 · 12/25同步正式版</span>
+      <span class="tag">測試系統 · 五類題庫共 3,000 題 · 12/26同步正式版</span>
       <h1>TCB襄理考試題庫</h1>
       <div class="banks" id="banks" role="group" aria-label="選擇題庫"></div>
       <p id="hero-desc"></p>
@@ -686,7 +686,7 @@ function loadExpl(bankName){
   if(!bk) return Promise.resolve(null);
   explPromise[bankName]=new Promise(function(resolve){
     var script=document.createElement("script");
-    script.src="explanations-"+bk.id+".js?v=20261225-test1";
+    script.src="explanations-"+bk.id+".js?v=20261226-test1";
     script.onload=function(){ resolve((window.EXPL_SNAPSHOT||{})[bankName]||null); };
     script.onerror=function(){ explPromise[bankName]=null; resolve(null); };
     document.head.appendChild(script);
@@ -798,7 +798,7 @@ function loadSnapshot(bankName){
   if(!bk) return Promise.resolve(null);
   snapPromise[bankName] = new Promise(function(resolve){
     var script = document.createElement("script");
-    script.src = "keynotes-"+bk.id+".js?v=20261225-test1";
+    script.src = "keynotes-"+bk.id+".js?v=20261226-test1";
     script.onload = function(){
       resolve((window.KEY_SNAPSHOT||{})[bankName] || null); };
     script.onerror = function(){ snapPromise[bankName]=null; resolve(null); };
