@@ -733,7 +733,7 @@ function explanationHtml(q){
      confirmed且無衝突註記才隱藏；待確認/推論/衝突題仍顯示標籤與解析 */
   return '<div id="expl-box"></div>';
 }
-function explFlagged(x){ return !!x && (x.s!=="confirmed" || !!x.c); }
+function explFlagged(x){ return !!x && (x.s!=="confirmed" || !!x.c || (x.e||"").indexOf("⚠")>=0); }
 function explReportBtnHtml(){
   return '<button class="expl-report-btn" id="expl-report-btn" type="button">解析錯誤回報</button>';
 }
